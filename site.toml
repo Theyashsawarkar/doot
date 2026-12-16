@@ -9,3 +9,22 @@ logo = "assets/logo.svg"
 shloka = "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।\nवातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये ॥"
 shloka_meaning = "Swift as thought, fast as the wind: I turn to Rāma's messenger."
 shloka_source = "Rāmarakṣā Stotra 33"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Your phone through KDE Connect, at a glance."
+more = "doot is your phone in a Vyom panel: battery and signal at the top, its actions as numbered tiles (send files and the clipboard, ring, ping, browse) and pairing, all on the keyboard."
+
+[[ideas]]
+title = "The phone at the top"
+text = "Battery and signal, the moment it opens."
+icon = "phone"
+
+[[ideas]]
+title = "Numbered actions"
+text = "Send a file, share the clipboard, ring it: each action is a tile with a number."
+icon = "keys"
+
+[[ideas]]
+title = "Unpair, kept apart"
+text = "It's red and set apart, so it's never pressed by accident."
+icon = "shield"
