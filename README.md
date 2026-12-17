@@ -15,6 +15,9 @@
 </p>
 <!-- /identity -->
 
+> [!NOTE]
+> **Retired from Vayu.** [ekatva](https://ekatva.theyashsawarkar.dev/) links the phone without KDE Connect, and [darpana](https://darpana.theyashsawarkar.dev/) shows it in Vyom. doot still works, and its code stays here for anyone who wants it.
+
 <p align="center">
   <b>Your phone through KDE Connect: battery and signal at a glance, send files and the clipboard, ring, ping, browse, pair.</b><br>
   Your phone, through KDE Connect. A tool for <a href="https://github.com/Theyashsawarkar/vyom">Vyom</a>, keyboard-driven panels for Wayland.

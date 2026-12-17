@@ -28,3 +28,9 @@ icon = "keys"
 title = "Unpair, kept apart"
 text = "It's red and set apart, so it's never pressed by accident."
 icon = "shield"
+
+# Retired from Vayu (2026-12-17): the page stays for anyone who still wants doot.
+[retired]
+by = "ekatva"
+by_name = "ekatva"
+why = "[ekatva](https://ekatva.theyashsawarkar.dev/) links the phone without KDE Connect, and [darpana](https://darpana.theyashsawarkar.dev/) shows it in Vyom."
